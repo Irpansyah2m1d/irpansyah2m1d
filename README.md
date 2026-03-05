@@ -1,39 +1,54 @@
-# Hi there, I'm Irpansyah! 👋
+# Hi there, I'm Irpansyah! 👋 
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=irpansyah&label=Profile%20views&color=0e75b6&style=flat" alt="irpansyah" />
 </p>
 
-### 👨‍💻 About Me
-I'm a passionate **Web Developer** and **Cybersecurity Enthusiast** based in Indonesia. I love building digital solutions that are not only functional but also secure. Currently, I'm focusing on local community projects and exploring the world of network security.
+### 🌟 IT & Learning Technology Professional
+I am dedicated to bridging the gap between technology and community. As the founder of **Kampung Digital Air Itam**, my mission is to empower rural communities through digital literacy and innovative technology solutions.
 
-- 🔭 I’m currently working on **[Air-Itam-Marketplace](https://github.com/irpansyah/air-itam-marketplace)**.
-- 🌱 I’m currently learning **Advanced Penetration Testing & React.js**.
-- 👯 I’m looking to collaborate on **Open Source E-commerce projects**.
-- 💬 Ask me about **Web Development, Phishing Defense, or Linux**.
-- ⚡ Fun fact: I spend more time in the terminal than in a browser.
+- [cite_start]📍 Based in: **PALI, Sumatera Selatan** [cite: 14, 31]
+- [cite_start]🚀 Founder: **Kampung Digital Air Itam** [cite: 25, 117]
+- [cite_start]🎓 Expertise: **Learning Technology, Full Stack Dev, & Community Tech Development** [cite: 11, 104]
+- [cite_start]🏆 Achievement: **2nd Winner of Local Innovation Award (2024)** 
+- 🌐 Portfolio: **[irpansyah.vercel.app](https://irpansyah.vercel.app/)**
 
 ---
 
-### 🛠️ My Tech Stack
+### 🛠️ Core Expertise & Tech Stack
 
-**Languages & Frameworks:**
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
+**Development & Design:**
+![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
 ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 
-**Tools & Security:**
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557CF2?style=for-the-badge&logo=kali-linux&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+**Education & Community Tech:**
+![Scratch](https://img.shields.io/badge/Scratch-4D97FF?style=for-the-badge&logo=scratch&logoColor=white)
+![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-00A6ED?style=for-the-badge&logo=openai&logoColor=white)
 
 ---
 
-### 📊 GitHub Stats
+### 📁 Featured Projects & Innovations
 
+| Innovation / Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[Air-Itam-Marketplace](https://github.com/irpansyah/air-itam-marketplace)** | [cite_start]Empowering local traders in Air Itam through digital commerce[cite: 40]. | Laravel, MySQL |
+| **SIGAP App (GPS)** | [cite_start]Information system for teacher attendance and student monitoring[cite: 48, 53]. | PWA, Database |
+| **Grave Care** | [cite_start]Innovative digital service for managing and locating abandoned graves[cite: 44, 45]. | UI/UX, Navigation System |
+| **E-Modul Sakti Scratch** | [cite_start]Interactive coding module for Computational Thinking[cite: 147, 148]. | Educational Technology |
+
+---
+
+### 📝 Latest Blog & Insights
+- [cite_start]**TRUE STORY:** Kampung Digital Air Itam: Komunitas Kecil yang Mengantar ke Mekkah[cite: 90, 91].
+- [cite_start]**Digital Literacy:** Membangun Literasi Digital di Pelosok Desa[cite: 94].
+- [cite_start]**EdTech:** Implementasi Cloud Computing dalam Dunia Pendidikan[cite: 101].
+
+---
+
+### 📊 GitHub Statistics
 <p align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=irpansyah&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=irpansyah&layout=compact&theme=tokyonight" />
@@ -41,9 +56,11 @@ I'm a passionate **Web Developer** and **Cybersecurity Enthusiast** based in Ind
 
 ---
 
-### 📫 Connect with me
-[<img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />](https://linkedin.com/in/yourusername)
-[<img src="https://img.shields.io/badge/instagram-%23E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white" />](https://instagram.com/yourusername)
+### 📫 Let's Collaborate!
+I'm open to web development projects and community initiatives.
+- [cite_start]**Instagram:** [@kampungdigitalairitam](https://instagram.com/kampungdigitalairitam) [cite: 35]
+- [cite_start]**YouTube:** [TIA Programming](https://youtube.com/@tiaprogramming) [cite: 75]
+- [cite_start]**WhatsApp:** [Chat with me](https://wa.me/your-number-here) [cite: 165]
 
 ---
-*“Security is not a product, but a process.”*
+[cite_start]*"Bridging Technology & Community"* [cite: 12]
